@@ -1,0 +1,52 @@
+WEEK 02 - STUDY-TIME STATISTICS
+================================
+
+INPUT DATA
+Study hours: [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]
+Quiz marks:  [42.0, 48.0, 55.0, 62.0, 68.0, 74.0, 81.0, 88.0]
+
+STUDY HOURS
+{
+  "count": 8,
+  "mean": 2.8125,
+  "median": 2.75,
+  "population_variance": 1.55859375,
+  "sample_variance": 1.78125,
+  "population_standard_deviation": 1.248436522214886,
+  "sample_standard_deviation": 1.334634781503914
+}
+
+QUIZ MARKS
+{
+  "count": 8,
+  "mean": 64.75,
+  "median": 65.0,
+  "population_variance": 225.1875,
+  "sample_variance": 257.35714285714283,
+  "population_standard_deviation": 15.006248698458919,
+  "sample_standard_deviation": 16.04235465438733
+}
+
+DOT PRODUCT
+[1.0, 2.0, 3.0] . [4.0, 5.0, 6.0] = 32.0000
+
+PAIRED STATISTICS
+Sample covariance: 21.303571
+Pearson correlation: 0.994997
+
+OUTLIER TEST (5.0 changed to 25.0)
+Mean:   2.8125 -> 5.3125
+Median: 2.7500 -> 2.7500
+Population variance: 1.5586 -> 56.2461
+
+CONSTANT VECTOR TEST
+Vector: [5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0]
+Population standard deviation: 0.0000
+Correlation: undefined (zero standard deviation; division by zero avoided)
+
+GRADIENT DESCENT (1000 ITERATIONS)
+Learning rate 0.01: final MSE = 0.00998054
+Learning rate 0.1: final MSE = 0.00998054
+
+Interpretation: The 0.1 learning rate converges faster on this standardized dataset.
+Correlation indicates association, not causation.
